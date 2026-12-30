@@ -432,7 +432,7 @@ export const experience: ExperienceItem[] = [
   {
     id: 'unc-rdu',
     // EDIT THIS: Replace [YYYY] with the year you started in the library/RDU role
-    period: '[YYYY] – Present',
+    period: '[2026] – Present',
     role: 'Digital Repository & AI Automation Specialist',
     organization: 'Universidad Nacional de Córdoba (UNC)',
     location: 'Córdoba, Argentina',
@@ -447,7 +447,7 @@ export const experience: ExperienceItem[] = [
   {
     id: 'unc-ops',
     // EDIT THIS: Replace [YYYY] with your exact years in Mesa de Entradas & Student Affairs
-    period: '[YYYY] – [YYYY] · 10 yrs',
+    period: '[2015] – [2025] · 10 yrs',
     role: 'Operations & Case Management Coordinator',
     organization: 'Universidad Nacional de Córdoba (Legal, Technical & Student Services)',
     location: 'Córdoba, Argentina',
@@ -461,7 +461,7 @@ export const experience: ExperienceItem[] = [
   {
     id: 'amex',
     // EDIT THIS: Replace [YYYY] with your exact years at American Express
-    period: '[YYYY] – [YYYY]',
+    period: '[2013] – [2015]',
     role: 'Customer Service Representative',
     organization: 'American Express',
     location: 'Argentina',
