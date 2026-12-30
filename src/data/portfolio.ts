@@ -100,7 +100,7 @@ export interface ExperimentItem {
 
 export const profile: ProfileData = {
   // EDIT THIS: Your full name & initials mark
-  name: 'Your Name',
+  name: 'Ezequiel Urquidi',
   shortMark: 'YN',
   eyebrow: 'Córdoba, Argentina · GMT-3 · Remote-Ready',
   role: 'Operations, Product & AI Automation Builder',
@@ -111,7 +111,7 @@ export const profile: ProfileData = {
   availability: 'Open to Remote Roles — US / EU (Contractor)',
 
   // EDIT THIS: Your real email & public profile links
-  email: 'hello@yourdomain.com',
+  email: 'ezeurquidi@gmail.com',
   linkedin: 'https://www.linkedin.com/in/your-handle',
   linkedinLabel: 'linkedin.com/in/your-handle',
   github: 'https://github.com/poonkrocker',
